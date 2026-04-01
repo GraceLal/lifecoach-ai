@@ -119,3 +119,4 @@ To evolve this prototype into a full app:
 ## License
 
 MIT
+# lifecoach-ai
